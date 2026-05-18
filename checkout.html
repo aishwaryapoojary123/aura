@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | AURA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { dark: '#111827' }, fontFamily: { serif: ['Playfair Display', 'serif'] } } } }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-900 antialiased font-sans">
+    
+    <div class="min-h-screen flex flex-col-reverse lg:flex-row">
+        <!-- Left Column: Forms -->
+        <div class="w-full lg:w-3/5 bg-white px-4 sm:px-12 lg:px-24 py-12 lg:py-20 border-r border-gray-200">
+            <div class="max-w-2xl mx-auto">
+                <a href="index.html" class="font-serif text-4xl font-bold tracking-widest text-dark mb-10 block text-center lg:text-left">AURA</a>
+
+                <nav class="flex text-xs text-gray-500 mb-10" aria-label="Breadcrumb">
+                    <ol class="inline-flex items-center space-x-2">
+                        <li><a href="cart.html" class="hover:text-dark">Cart</a></li>
+                        <li><span class="mx-1">></span></li>
+                        <li class="font-medium text-dark">Information</li>
+                        <li><span class="mx-1">></span></li>
+                        <li>Shipping</li>
+                        <li><span class="mx-1">></span></li>
+                        <li>Payment</li>
+                    </ol>
+                </nav>
+
+                <form>
+                    <!-- Contact Info -->
+                    <section class="mb-10">
+                        <div class="flex justify-between items-center mb-4">
+                            <h2 class="text-xl font-serif">Contact Information</h2>
+                            <span class="text-sm text-gray-500">Already have an account? <a href="login.html" class="text-dark underline">Log in</a></span>
+                        </div>
+                        <input type="email" placeholder="Email Address" class="w-full border border-gray-300 rounded p-3 mb-3 focus:outline-none focus:border-dark focus:ring-1 focus:ring-dark" required>
+                        <label class="flex items-center gap-2 text-sm text-gray-600">
+                            <input type="checkbox" class="rounded border-gray-300 text-dark focus:ring-dark">
+                            Email me with news and offers
+                        </label>
+                    </section>
+
+                    <!-- Shipping Address -->
+                    <section class="mb-10">
+                        <h2 class="text-xl font-serif mb-4">Shipping Address</h2>
+                        <div class="grid grid-cols-2 gap-4 mb-4">
+                            <input type="text" placeholder="First name" class="col-span-2 sm:col-span-1 w-full border border-gray-300 rounded p-3 focus:outline-none focus:border-dark">
+                            <input type="text" placeholder="Last name" class="col-span-2 sm:col-span-1 w-full border border-gray-300 rounded p-3 focus:outline-none focus:border-dark">
+                        </div>
+                        <input type="text" placeholder="Company (optional)" class="w-full border border-gray-300 rounded p-3 mb-4 focus:outline-none focus:border-dark">
+                        <input type="text" placeholder="Address" class="w-full border border-gray-300 rounded p-3 mb-4 focus:outline-none focus:border-dark">
+                        <input type="text" placeholder="Apartment, suite, etc. (optional)" class="w-full border border-gray-300 rounded p-3 mb-4 focus:outline-none focus:border-dark">
+                        
+                        <div class="grid grid-cols-3 gap-4 mb-4">
+                            <input type="text" placeholder="City" class="col-span-3 sm:col-span-1 w-full border border-gray-300 rounded p-3 focus:outline-none focus:border-dark">
+                            <select class="col-span-3 sm:col-span-1 w-full border border-gray-300 rounded p-3 bg-white focus:outline-none focus:border-dark">
+                                <option>United States</option>
+                                <option>United Kingdom</option>
+                                <option>Canada</option>
+                            </select>
+                            <input type="text" placeholder="ZIP code" class="col-span-3 sm:col-span-1 w-full border border-gray-300 rounded p-3 focus:outline-none focus:border-dark">
+                        </div>
+                        <input type="tel" placeholder="Phone" class="w-full border border-gray-300 rounded p-3 focus:outline-none focus:border-dark">
+                    </section>
+
+                    <div class="flex flex-col-reverse sm:flex-row justify-between items-center mt-12 gap-4">
+                        <a href="cart.html" class="text-dark hover:text-gray-600 text-sm">< Return to cart</a>
+                        <button type="submit" class="w-full sm:w-auto bg-dark text-white px-8 py-4 font-medium tracking-widest uppercase hover:bg-gray-800 rounded">Continue to Shipping</button>
+                    </div>
+                </form>
+
+                <div class="mt-20 border-t border-gray-200 pt-6 flex gap-4 text-xs text-gray-500">
+                    <a href="#" class="hover:text-dark">Refund policy</a>
+                    <a href="#" class="hover:text-dark">Shipping policy</a>
+                    <a href="#" class="hover:text-dark">Privacy policy</a>
+                    <a href="#" class="hover:text-dark">Terms of service</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Column: Order Summary -->
+        <div class="w-full lg:w-2/5 px-4 sm:px-12 py-12 lg:py-20 lg:sticky lg:top-0 lg:h-screen lg:overflow-y-auto">
+            <div class="max-w-md mx-auto lg:ml-0 lg:mr-auto">
+                <!-- Items -->
+                <div class="space-y-4 mb-6">
+                    <div class="flex items-center gap-4">
+                        <div class="relative">
+                            <div class="w-16 h-16 rounded bg-gray-200 overflow-hidden border border-gray-200">
+                                <img src="images/dress_1.jpg" alt="Item" class="w-full h-full object-cover">
+                            </div>
+                            <span class="absolute -top-2 -right-2 bg-gray-500 text-white w-5 h-5 flex items-center justify-center rounded-full text-xs">1</span>
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="text-sm font-medium">Classic Wool Blend Coat</h4>
+                            <p class="text-xs text-gray-500">Camel / M</p>
+                        </div>
+                        <span class="text-sm font-medium">$345.00</span>
+                    </div>
+
+                    <div class="flex items-center gap-4">
+                        <div class="relative">
+                            <div class="w-16 h-16 rounded bg-gray-200 overflow-hidden border border-gray-200">
+                                <img src="images/other_2.jpg" alt="Item" class="w-full h-full object-cover">
+                            </div>
+                            <span class="absolute -top-2 -right-2 bg-gray-500 text-white w-5 h-5 flex items-center justify-center rounded-full text-xs">1</span>
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="text-sm font-medium">Structured Leather Tote</h4>
+                            <p class="text-xs text-gray-500">Black / One Size</p>
+                        </div>
+                        <span class="text-sm font-medium">$280.00</span>
+                    </div>
+                </div>
+
+                <!-- Discount -->
+                <div class="flex gap-2 py-6 border-y border-gray-200 mb-6">
+                    <input type="text" placeholder="Gift card or discount code" class="flex-1 border border-gray-300 rounded p-3 focus:outline-none focus:border-dark">
+                    <button class="bg-gray-200 text-gray-600 px-6 rounded font-medium hover:bg-gray-300">Apply</button>
+                </div>
+
+                <!-- Totals -->
+                <div class="space-y-3 text-sm text-gray-600 mb-6">
+                    <div class="flex justify-between">
+                        <span>Subtotal</span>
+                        <span class="font-medium text-dark">$625.00</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span>Shipping</span>
+                        <span class="text-xs">Calculated at next step</span>
+                    </div>
+                </div>
+
+                <div class="flex justify-between items-center text-lg font-medium border-t border-gray-200 pt-6">
+                    <span>Total</span>
+                    <div class="flex items-center gap-2">
+                        <span class="text-xs text-gray-500 font-normal">USD</span>
+                        <span>$625.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-20 pb-10 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Brand Info -->
+                <div class="lg:col-span-1">
+                    <a href="index.html" class="font-serif text-3xl font-bold tracking-widest text-white mb-6 block">AURA</a>
+                    <p class="text-gray-400 text-sm font-light mb-6">Redefining modern luxury through minimalist design and uncompromising quality.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fa-brands fa-instagram text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fa-brands fa-pinterest text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fa-brands fa-tiktok text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fa-brands fa-twitter text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Links 1 -->
+                <div>
+                    <h4 class="font-medium tracking-wider uppercase text-sm mb-6">Shop</h4>
+                    <ul class="space-y-4 text-gray-400 font-light text-sm">
+                        <li><a href="shop.html" class="hover:text-white transition-colors">New Arrivals</a></li>
+                        <li><a href="shop.html" class="hover:text-white transition-colors">Ready to Wear</a></li>
+                        <li><a href="shop.html" class="hover:text-white transition-colors">Accessories</a></li>
+                        <li><a href="shop.html" class="hover:text-white transition-colors">Footwear</a></li>
+                        <li><a href="shop.html" class="hover:text-white transition-colors">Gift Cards</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Links 2 -->
+                <div>
+                    <h4 class="font-medium tracking-wider uppercase text-sm mb-6">Information</h4>
+                    <ul class="space-y-4 text-gray-400 font-light text-sm">
+                        <li><a href="about.html" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Sustainability</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Store Locator</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Links 3 -->
+                <div>
+                    <h4 class="font-medium tracking-wider uppercase text-sm mb-6">Customer Care</h4>
+                    <ul class="space-y-4 text-gray-400 font-light text-sm">
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Shipping & Returns</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Size Guide</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500 font-light">
+                <p>&copy; 2026 AURA Fashion. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

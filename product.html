@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classic Wool Blend Coat | AURA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { dark: '#111827', light: '#F9FAFB' },
+                    fontFamily: { sans: ['Inter', 'sans-serif'], serif: ['Playfair Display', 'serif'] }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-white text-dark antialiased">
+
+    <!-- Navbar Snippet -->
+    <nav class="fixed w-full z-50 bg-white border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="font-serif text-3xl font-bold tracking-widest text-dark">AURA</a>
+                </div>
+                <div class="hidden lg:flex space-x-10">
+                    <a href="index.html" class="text-gray-500 hover:text-dark font-medium transition-colors">Home</a>
+                    <a href="shop.html" class="text-dark font-medium border-b-2 border-dark pb-1">Shop</a>
+                </div>
+                <div class="flex items-center space-x-5 lg:space-x-6">
+                    <button id="cart-btn" class="text-dark hover:text-gray-600 transition-colors relative">
+                        <i class="fa-solid fa-bag-shopping text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <div class="pt-28 pb-4 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <nav class="flex text-sm text-gray-500" aria-label="Breadcrumb">
+            <ol class="inline-flex items-center space-x-1 md:space-x-3">
+                <li class="inline-flex items-center"><a href="index.html" class="hover:text-dark">Home</a></li>
+                <li><div class="flex items-center"><i class="fa-solid fa-angle-right text-xs mx-2"></i><a href="shop.html" class="hover:text-dark">Shop</a></div></li>
+                <li><div class="flex items-center"><i class="fa-solid fa-angle-right text-xs mx-2"></i><span class="text-dark font-medium">Classic Wool Blend Coat</span></div></li>
+            </ol>
+        </nav>
+    </div>
+
+    <!-- Product Details Section -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
+        <div class="lg:grid lg:grid-cols-2 lg:gap-x-12 xl:gap-x-16">
+            
+            <!-- Image Gallery -->
+            <div class="flex flex-col-reverse lg:flex-row gap-4 lg:gap-6">
+                <!-- Thumbnails -->
+                <div class="flex lg:flex-col gap-4 overflow-x-auto lg:overflow-visible w-full lg:w-24 shrink-0 hide-scrollbar pb-2 lg:pb-0">
+                    <img src="images/dress_1.jpg" alt="Thumb 1" class="product-thumbnail w-20 lg:w-full aspect-[3/4] object-cover cursor-pointer ring-2 ring-black rounded-md">
+                    <img src="images/dress_3.jpg" alt="Thumb 2" class="product-thumbnail w-20 lg:w-full aspect-[3/4] object-cover cursor-pointer rounded-md border border-gray-200">
+                    <img src="images/dress_5.jpg" alt="Thumb 3" class="product-thumbnail w-20 lg:w-full aspect-[3/4] object-cover cursor-pointer rounded-md border border-gray-200">
+                </div>
+                <!-- Main Image -->
+                <div class="w-full relative aspect-[3/4] bg-gray-100 rounded-lg overflow-hidden">
+                    <img id="main-product-image" src="images/dress_1.jpg" alt="Regal Anarkali" class="absolute inset-0 w-full h-full object-cover">
+                </div>
+            </div>
+
+            <!-- Product Info -->
+            <div class="mt-10 lg:mt-0">
+                <div class="mb-6 border-b border-gray-100 pb-6">
+                    <h1 class="font-serif text-3xl sm:text-4xl text-dark mb-2">Regal Wool Coat</h1>
+                    <div class="flex items-center gap-4 mb-4">
+                        <span class="text-2xl font-medium">$345.00</span>
+                        <div class="flex items-center text-gold text-sm">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="text-gray-500 ml-2">(42 Reviews)</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-500 font-light leading-relaxed">
+                        A timeless silhouette redefined for the modern wardrobe. This single-breasted coat is meticulously tailored from a premium wool blend, offering warmth without weight. Features classic notch lapels, structured shoulders, and deep welt pockets.
+                    </p>
+                </div>
+
+                <!-- Form Selection -->
+                <form class="mb-8 border-b border-gray-100 pb-8">
+                    <!-- Color -->
+                    <div class="mb-6">
+                        <div class="flex justify-between items-center mb-3">
+                            <h3 class="text-sm font-medium">Color: <span class="text-gray-500 font-light ml-1">Camel</span></h3>
+                        </div>
+                        <div class="flex gap-3">
+                            <button type="button" class="w-8 h-8 rounded-full bg-[#C19A6B] ring-2 ring-offset-2 ring-black"></button>
+                            <button type="button" class="w-8 h-8 rounded-full bg-black border border-gray-200"></button>
+                            <button type="button" class="w-8 h-8 rounded-full bg-[#2F4F4F] border border-gray-200"></button>
+                        </div>
+                    </div>
+
+                    <!-- Size -->
+                    <div class="mb-8">
+                        <div class="flex justify-between items-center mb-3">
+                            <h3 class="text-sm font-medium">Size</h3>
+                            <a href="#" class="text-sm text-gray-500 underline decoration-gray-300 underline-offset-4">Size Guide</a>
+                        </div>
+                        <div class="grid grid-cols-4 sm:grid-cols-5 gap-3">
+                            <button type="button" class="size-btn bg-white text-dark border border-gray-300 py-3 text-sm font-medium hover:border-dark transition-colors">XS</button>
+                            <button type="button" class="size-btn bg-white text-dark border border-gray-300 py-3 text-sm font-medium hover:border-dark transition-colors">S</button>
+                            <button type="button" class="size-btn bg-black text-white border border-black py-3 text-sm font-medium transition-colors">M</button>
+                            <button type="button" class="size-btn bg-white text-dark border border-gray-300 py-3 text-sm font-medium hover:border-dark transition-colors disabled:opacity-50 disabled:cursor-not-allowed">L</button>
+                            <button type="button" class="size-btn bg-white text-dark border border-gray-300 py-3 text-sm font-medium hover:border-dark transition-colors">XL</button>
+                        </div>
+                    </div>
+
+                    <!-- Actions -->
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <div class="flex items-center border border-dark rounded-none h-14 w-full sm:w-1/3">
+                            <button type="button" id="qty-minus" class="w-12 h-full flex items-center justify-center text-gray-500 hover:text-dark hover:bg-gray-50 transition-colors">-</button>
+                            <input type="number" id="qty-input" value="1" min="1" max="10" class="flex-1 text-center bg-transparent focus:outline-none font-medium h-full border-x border-gray-200" readonly>
+                            <button type="button" id="qty-plus" class="w-12 h-full flex items-center justify-center text-gray-500 hover:text-dark hover:bg-gray-50 transition-colors">+</button>
+                        </div>
+                        <button type="button" class="w-full sm:w-2/3 h-14 bg-dark text-white font-medium tracking-widest uppercase hover:bg-gray-800 transition-colors">
+                            Add to Bag
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Accordions for Details -->
+                <div class="space-y-4">
+                    <details class="group border-b border-gray-100 pb-4" open>
+                        <summary class="flex justify-between items-center font-medium cursor-pointer list-none">
+                            <span>Details & Care</span>
+                            <span class="transition group-open:rotate-180"><i class="fa-solid fa-chevron-down text-xs"></i></span>
+                        </summary>
+                        <div class="text-gray-500 font-light text-sm mt-4 space-y-2">
+                            <ul class="list-disc pl-5 space-y-1">
+                                <li>70% Wool, 30% Cashmere blend</li>
+                                <li>Fully lined in 100% Cupro</li>
+                                <li>Single-breasted button fastening</li>
+                                <li>Dry clean only</li>
+                                <li>Made in Italy</li>
+                            </ul>
+                        </div>
+                    </details>
+                    <details class="group border-b border-gray-100 pb-4">
+                        <summary class="flex justify-between items-center font-medium cursor-pointer list-none">
+                            <span>Shipping & Returns</span>
+                            <span class="transition group-open:rotate-180"><i class="fa-solid fa-chevron-down text-xs"></i></span>
+                        </summary>
+                        <div class="text-gray-500 font-light text-sm mt-4 space-y-2">
+                            <p>Complimentary express shipping on orders over $200. Standard delivery takes 3-5 business days.</p>
+                            <p>Returns are accepted within 30 days of delivery. Items must be unworn with original tags attached.</p>
+                        </div>
+                    </details>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Related Products -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+        <h2 class="font-serif text-2xl md:text-3xl text-dark mb-10 text-center">Complete the Look</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Related 1 -->
+            <div class="group">
+                <div class="relative bg-white overflow-hidden rounded-lg mb-4 aspect-[3/4]">
+                    <img src="images/other_2.jpg" alt="Product" class="product-card-img absolute inset-0 w-full h-full object-cover">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-sm font-medium text-dark"><a href="product.html">Cashmere Knit Sweater</a></h3>
+                    </div>
+                    <span class="text-sm font-medium">$220</span>
+                </div>
+            </div>
+            <!-- Related 2 -->
+            <div class="group">
+                <div class="relative bg-white overflow-hidden rounded-lg mb-4 aspect-[3/4]">
+                    <img src="images/top_2.jpg" alt="Product" class="product-card-img absolute inset-0 w-full h-full object-cover">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-sm font-medium text-dark"><a href="product.html">High-Rise Trousers</a></h3>
+                    </div>
+                    <span class="text-sm font-medium">$175</span>
+                </div>
+            </div>
+             <!-- Related 3 -->
+             <div class="group">
+                <div class="relative bg-white overflow-hidden rounded-lg mb-4 aspect-[3/4]">
+                    <img src="images/dress_7.jpg" alt="Product" class="product-card-img absolute inset-0 w-full h-full object-cover">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-sm font-medium text-dark"><a href="product.html">Structured Leather Tote</a></h3>
+                    </div>
+                    <span class="text-sm font-medium">$280</span>
+                </div>
+            </div>
+             <!-- Related 4 -->
+             <div class="group">
+                <div class="relative bg-white overflow-hidden rounded-lg mb-4 aspect-[3/4]">
+                    <img src="images/other_7.jpg" alt="Product" class="product-card-img absolute inset-0 w-full h-full object-cover">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-sm font-medium text-dark"><a href="product.html">Leather Ankle Boots</a></h3>
+                    </div>
+                    <span class="text-sm font-medium">$240</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+        <!-- Footer -->
+        <!-- Footer -->
+        <!-- Newsletter -->
+    <section class="py-24 px-4 bg-white text-center">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="font-serif text-3xl md:text-4xl text-dark mb-4">Join The Club</h2>
+            <p class="text-gray-500 font-light mb-8">Subscribe to receive 15% off your first order, access to exclusive releases, and tailored style advice.</p>
+            <form class="flex flex-col sm:flex-row gap-3">
+                <input type="email" placeholder="Your email address" class="flex-1 bg-gray-50 border border-gray-200 px-6 py-4 focus:outline-none focus:border-dark focus:ring-1 focus:ring-dark" required>
+                <button type="submit" class="bg-dark text-white px-8 py-4 font-medium tracking-widest uppercase hover:bg-gray-800 transition-colors">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-20 pb-10 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Brand Info -->
+                <div class="lg:col-span-1">
+                    <a href="index.html" class="font-serif text-3xl font-bold tracking-widest text-white mb-6 block">AURA</a>
+                    <p class="text-gray-400 text-sm font-light mb-6">Redefining modern luxury through minimalist design and uncompromising quality.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fa-brands fa-instagram text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fa-brands fa-pinterest text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fa-brands fa-tiktok text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors"><i class="fa-brands fa-twitter text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Links 1 -->
+                <div>
+                    <h4 class="font-medium tracking-wider uppercase text-sm mb-6">Shop</h4>
+                    <ul class="space-y-4 text-gray-400 font-light text-sm">
+                        <li><a href="shop.html" class="hover:text-white transition-colors">New Arrivals</a></li>
+                        <li><a href="shop.html" class="hover:text-white transition-colors">Ready to Wear</a></li>
+                        <li><a href="shop.html" class="hover:text-white transition-colors">Accessories</a></li>
+                        <li><a href="shop.html" class="hover:text-white transition-colors">Footwear</a></li>
+                        <li><a href="shop.html" class="hover:text-white transition-colors">Gift Cards</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Links 2 -->
+                <div>
+                    <h4 class="font-medium tracking-wider uppercase text-sm mb-6">Information</h4>
+                    <ul class="space-y-4 text-gray-400 font-light text-sm">
+                        <li><a href="about.html" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Sustainability</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Store Locator</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Links 3 -->
+                <div>
+                    <h4 class="font-medium tracking-wider uppercase text-sm mb-6">Customer Care</h4>
+                    <ul class="space-y-4 text-gray-400 font-light text-sm">
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Shipping & Returns</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Size Guide</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500 font-light">
+                <p>&copy; 2026 AURA Fashion. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/product.js"></script>
+</body>
+</html>
